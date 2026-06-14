@@ -183,8 +183,9 @@ textarea.form-input { resize: vertical; min-height: 100px; }
   .nav-links { gap: 1rem; }
   .nav-links a { font-size: 12px; }
   .wrapper { padding: 0 1.25rem; }
-  .hero { grid-template-columns: 1fr; padding: 4rem 0; }
-  .avatar-wrap { display: none; }
+  .hero { grid-template-columns: 1fr; gap: 2.5rem; padding: 4rem 0; }
+  .avatar-wrap { display: block; justify-self: center; }
+  .avatar { width: 140px; height: 140px; }
   .divider { margin: 0 1.25rem; }
   .project-row, .contact-grid, .iq-card { grid-template-columns: 1fr; }
   .project-row.reverse { direction: ltr; }
