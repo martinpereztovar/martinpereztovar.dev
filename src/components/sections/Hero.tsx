@@ -4,6 +4,24 @@ import Image from "next/image";
 import { useEffect, useRef } from "react";
 import profilePhoto from "@/img/foto-martin.jpg";
 
+function ProfilePhoto({ placement }: { placement: "mobile" | "desktop" }) {
+  return (
+    <div className={`avatar-wrap avatar-${placement}`}>
+      <div className="avatar">
+        <Image
+          src={profilePhoto}
+          alt="Foto de perfil de Martín Pérez Tovar"
+          className="avatar-photo"
+          fill
+          sizes={placement === "mobile" ? "140px" : "200px"}
+          priority
+        />
+      </div>
+      <div className="avatar-ring" />
+    </div>
+  );
+}
+
 export default function Hero() {
   const targetRef = useRef<HTMLSpanElement>(null);
   const cursorRef = useRef<HTMLSpanElement>(null);
@@ -46,6 +64,9 @@ export default function Hero() {
             <span ref={targetRef} />
             <span ref={cursorRef} className="typewriter-cursor" />
           </div>
+
+          <ProfilePhoto placement="mobile" />
+
           <h1 className="hero-name">
             Martín
             <br />
@@ -68,19 +89,8 @@ export default function Hero() {
             </a>
           </div>
         </div>
-        <div className="avatar-wrap">
-          <div className="avatar">
-            <Image
-              src={profilePhoto}
-              alt="Foto de perfil de Martín Pérez Tovar"
-              className="avatar-photo"
-              fill
-              sizes="200px"
-              priority
-            />
-          </div>
-          <div className="avatar-ring" />
-        </div>
+
+        <ProfilePhoto placement="desktop" />
       </section>
     </div>
   );

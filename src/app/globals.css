@@ -80,6 +80,7 @@ body {
 .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--border); transition: border-color 0.2s; }
 .btn-ghost:hover { border-color: var(--muted); }
 .avatar-wrap { position: relative; flex-shrink: 0; }
+.avatar-mobile { display: none; }
 .avatar { position: relative; width: 200px; height: 200px; border-radius: 50%; background: linear-gradient(135deg, var(--surface), var(--border)); border: 2px solid var(--border); overflow: hidden; clip-path: circle(50%); }
 .avatar-photo { border-radius: 50%; object-fit: cover; object-position: center 28%; clip-path: circle(50%); }
 .avatar-ring { position: absolute; inset: -8px; border-radius: 50%; border: 1px solid var(--accent); opacity: 0.3; }
@@ -184,7 +185,8 @@ textarea.form-input { resize: vertical; min-height: 100px; }
   .nav-links a { font-size: 12px; }
   .wrapper { padding: 0 1.25rem; }
   .hero { grid-template-columns: 1fr; gap: 2.5rem; padding: 4rem 0; }
-  .avatar-wrap { display: block; justify-self: center; }
+  .avatar-desktop { display: none; }
+  .avatar-mobile { display: block; width: fit-content; margin: 0 auto 2rem; }
   .avatar { width: 140px; height: 140px; }
   .divider { margin: 0 1.25rem; }
   .project-row, .contact-grid, .iq-card { grid-template-columns: 1fr; }
